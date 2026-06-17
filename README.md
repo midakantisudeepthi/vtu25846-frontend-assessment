@@ -31,8 +31,8 @@ src/
 - npm install
 - npm start
 - npm run dev
-##Links
+## Links
 localserver link -  http://localhost:5173/
 Postman GET link -  http://localhost:5173/
 Postman POST link - https://jsonplaceholder.typicode.com/users
-Output Images are uploaded in folder 
+## Output Images are uploaded in folder 
